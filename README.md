@@ -75,6 +75,11 @@ All tasks, notes, streaks, study hours, and analytics are stored using browser L
 
 Student Hub provides a clean and modern dashboard experience that helps students transform daily study habits into measurable progress.
 
+## 🌐 Live Demo
+
+https://lively-sprite-bf737b.netlify.app
+
 ---
+
 
 *"Small daily improvements lead to remarkable long-term results."*
