@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar" id="sideBar">
+            <p id="heading"><i class="fa-solid fa-book"></i>Study Flow</p>
+            <span>Focus &bull; Plan &bull; Achieve</span>
+            <p><i class="fa-regular fa-house"></i>Dashboard</p>
+            <p><i class="fa-solid fa-list-check"></i>Tasks</p>
+            <p><i class="fa-solid fa-alarm-clock"></i>Pomodoro Timer</p>
+            <p><i class="fa-solid fa-calendar"></i>Calendar</p>
+            <p><i class="fa-solid fa-note-sticky"></i>Notes</p>
+            <p><i class="fa-solid fa-arrow-up-right-dots"></i>Progress</p>
+            <p><i class="fa-solid fa-bullseye"></i>Goals</p>
+            <p><i class="fa-solid fa-gear"></i>Settings</p>
+
+            <img src="https://5.imimg.com/data5/SELLER/Default/2022/9/RB/SK/ML/148030461/table-lamp-for-study-i-night-lamp-i-study-lamp-for-students-i-led-table-lamp-1000x1000.jpg" alt="study lamp">
+        </aside>
+
+      <div class="main-content">
+          <div class="nav-bar">
+          <div class="left-nav">
+              <p class="menu-icon" id="menuBar"><i class="fa-solid fa-bars"></i></p>
+             <p class="std-dashboard">Student Dashboard👋</p>
+          </div>
+          <div class="right-nav">
+             
+           
+           <p class="sun"><i class="fa-solid fa-sun"></i></p>
+           <p class="bell"><i class="fa-solid fa-bell"></i></p>
+           <span class="circle"></span>
+           <img src="images/myphoto.png" alt="">
+
+          </div>
+        </div>
+
+        <div class="hero-section">
+            <div class="box">
+               <p class="box-heading"> <img class="logo" src="https://tse2.mm.bing.net/th/id/OIP.bWHBLbhu_bUjV0rX4h_qPAHaHa?pid=Api&P=0&h=180" alt="logo">Tasks Completed</p>
+               <p class="ratio"> <span class="number" id="completed-count">0</span> <span class="small-text" id="total-count"> / 0</span> </p>
+               <img class="picture" src="https://as2.ftcdn.net/v2/jpg/02/74/42/47/1000_F_274424759_ObrUEQBN2r0IYygXn2vjuykP7YrSOk4c.jpg" alt="progress">
+               
+               <p class="percent"><span class="percentage"><i>Task</i></span> <span class="day">Completion Rate!</span></p>
+            </div>
+              <div class="box">
+               <p class="box-heading"> <img class="logo" src="https://png.pngtree.com/png-clipart/20220918/original/pngtree-blue-classic-wall-clock-design-free-vector-download-png-image_8622337.png" alt="logo">Study Hours</p>
+               <p class="ratio"> <span class="number" id="studyHours">0</span> <span class="small-text"> hrs</span> </p>
+               <img class="picture" src="https://tse3.mm.bing.net/th/id/OIP.trfYGkFWdk90I2S5GbQBBQHaHa?pid=Api&P=0&h=180" alt="progress">
+               
+               <p class="percent"><span class="percentage">Good</span> <span class="day">Going!</span></p>
+            </div>
+              <div class="box">
+               <p class="box-heading"> <img class="logo" src="https://static.vecteezy.com/system/resources/previews/018/931/267/large_2x/goal-icon-target-png.png" alt="logo">Focus Sessions</p>
+               <p class="ratio"> <span class="number" id="focusCompleted">0</span> <span class="small-text"> / 5</span> </p>
+               <img class="picture" src="https://webstockreview.net/images/bullseye-clipart-8.jpg" alt="progress">
+               
+               <p class="percent"><span class="percentage"></span>keep <span class="day">Shining!</span></p>
+            </div>
+              <div class="box">
+               <p class="box-heading"> <img class="logo" src="https://tse1.mm.bing.net/th/id/OIP.1RZk4_b6QJzhkACcYV9lsQAAAA?pid=Api&P=0&h=180" alt="logo">Current Streak</p>
+               <p class="ratio"> <span class="number" id="streakCount">0</span> <span class="small-text"> days</span> </p>
+               <img class="picture" src="https://static.vecteezy.com/system/resources/previews/013/060/959/non_2x/fire-icon-fire-flame-flame-logo-fire-design-illustration-fire-icon-black-color-simple-sign-free-vector.jpg" alt="progress">
+               
+               <p class="comment">Keep it up!</p>
+            </div>
+        </div>
+        <div class="timerAndtasks">
+            <div class="task-box">
+          <div class="taskbtn tasks">
+            <p>Today's tasks</p>
+            <input  type="text" id="taskInput" class="hidden" placeholder="Enter task" style="height: 30px; width: 200px;">
+            <input type="text" id="subjectInput" class="hidden" placeholder="Enter subject">
+            <button id="addTaskBtn"> +  Add task</button>
+          </div>
+          <hr>
+          <div id="taskList">
+            
+          </div>
+         
+        </div>
+        <div class="timer">
+          <div class="pomo-timer">
+            <p>Pomodoro timer</p>
+            <span><i class="fa-solid fa-gear"></i></span>
+          </div>
+
+          <div class="breaks">
+            <p id="pomodoroTab" class="active-tab">Pomodoro</p>
+            <p id="shortTab" class="inactive-tab">Short Break</p>
+            <p id="longTab" class="inactive-tab">Long Break</p>
+          </div>
+          <hr>
+
+          <div class="timer-circle">
+            <div class="timer-content">
+              <h1 id="timerDisplay">25:00</h1>
+              <p id="sessionText">Focus Time</p>
+            </div>
+          </div>
+
+          <div class="btns">
+            <button class="start" id="startbtn"><i class="fa-solid fa-play"></i>Start</button>
+            <button class="reset" id="resetbtn"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+          </div>
+
+
+        </div>
+
+
+      
+
+      <div class="calendar">
+        <div class="cal-heading">
+          <h2>Calendar</h2>
+        </div>
+        <div class="year">
+          <p id="monthYear"></p>
+          <span>
+            <i class="fa-solid fa-angle-left" id="prevMonth"></i>
+            <i class="fa-solid fa-angle-right" id="nextMonth"></i></span>
+        </div>
+        <table  cellpadding = "10">
+          <thead>
+          <tr>
+            <th>Sun</th>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+            <th>Sat</th>
+
+          </tr>
+          </thead>
+          
+          <tbody id="calendarBody"></tbody>
+
+        </table>
+      </div>
+      </div>
+
+
+   <div class="progress-rate">
+
+    <div class="study-progress">
+
+        <div class="study-header">
+            <h3>Study Progress</h3>
+
+            <p id="thisWeek">This Week</p>
+        </div>
+
+        <div class="chart-wrapper">
+
+            <div class="hours">
+                <p>6h</p>
+                <p>4h</p>
+                <p>2h</p>
+                <p>0h</p>
+            </div>
+
+            <div class="chart">
+
+                <div class="bar-box">
+                    <div class="bar mon" id="monBar"></div>
+                    <p>Mon</p>
+                </div>
+
+                <div class="bar-box">
+                    <div class="bar tue" id="tueBar"></div>
+                    <p>Tue</p>
+                </div>
+
+                <div class="bar-box">
+                    <div class="bar wed" id="wedBar"></div>
+                    <p>Wed</p>
+                </div>
+
+                <div class="bar-box">
+                    <div class="bar thu" id="thuBar"></div>
+                    <p>Thu</p>
+                </div>
+
+                <div class="bar-box">
+                    <div class="bar fri" id="friBar"></div>
+                    <p>Fri</p>
+                </div>
+
+                <div class="bar-box">
+                    <div class="bar sat" id="satBar"></div>
+                    <p>Sat</p>
+                </div>
+
+                <div class="bar-box">
+                    <div class="bar sun" id="sunBar"></div>
+                    <p>Sun</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="notes">
+        <div class="note-text">
+            <h3>Notes</h3>
+        </div>
+         <input type="text" placeholder="Type a note..." id="noteInput">
+
+        <div class="note-paras" id="notesContainer">
+        </div>
+    </div>
+
+    <div class="motivation-quotes">
+      <div class="motivational-img">
+        <img id="quoteImage" src="https://learningwithangie.com/wp-content/uploads/2023/05/study-motivation-quotes.png" alt="">
+        <button id="newQuoteBtn">New Quote <i class="fa-solid fa-arrow-rotate-left"></i></button>
+      </div>
+    </div>
+
+</div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>

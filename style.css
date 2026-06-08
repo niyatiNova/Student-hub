@@ -1,0 +1,794 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+   
+    min-height: 100vh;
+    display: flex;
+    background-color: rgb(235, 241, 244);
+    
+
+}
+
+ /* Sidebar */
+
+.sidebar {
+    width: 200px;
+    background-color: rgb(19, 1, 51);
+    color: rgb(249, 239, 239);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+@media (max-width:768px){
+
+    .sidebar{
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 1000;
+        height: 100vh;
+    }
+
+}
+
+.sidebar p:hover{
+    background-color: rgb(31, 2, 81);
+    cursor: pointer;
+}
+
+
+.sidebar p{
+    padding: 10px;
+    font-size: 0.95rem;
+}
+
+.sidebar span{
+
+    margin-left: 40px;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+
+}
+
+#heading{
+    margin-top: 1rem;
+    
+}
+
+
+
+.sidebar img{
+    margin-left: 7px;
+    padding: 10px;
+    border-radius: 20px;
+    height: 200px;
+    width: 180px;
+    margin-top: 18rem;
+    
+}
+
+.sidebar i{
+    margin-right: 5px;
+}
+
+
+/* Navbar + hero-section */
+
+.main-content{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.nav-bar{
+    padding: 10px;
+    display: flex;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.nav-bar img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.left-nav{
+    display: flex;
+    gap: 3rem;
+}
+
+.menu-icon{
+    margin-top:8px;
+    font-size: 1.2rem;
+}
+
+.std-dashboard{
+    font-size: 1.3rem;
+    margin-top: 2px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 800;
+}
+
+.right-nav{
+    display: flex;
+    gap: 20px;
+}
+
+
+.right-nav span input{
+    height: 40px;
+    width: 250px;
+    padding-left: 30px;
+    border-radius: 10px;
+    background-color: rgb(230, 232, 232);
+    border: none;
+    
+}
+
+.right-nav span i{
+    position: absolute;
+    margin-left: 5px;
+    margin-top: 10px;
+}
+
+.sun{
+    margin-left: 2rem;
+    margin-top: 5px;
+}
+
+.bell{
+    margin-top: 5px;
+
+}
+
+.circle{
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background-color: rgb(68, 0, 128);
+    position: relative;
+    top: 0.1rem;
+    right: 1.7rem;
+    
+}
+
+.hero-section{
+    display: flex;
+}
+
+.box{
+    margin: 10px;
+    background-color: white;
+    height: 150px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+
+
+.logo{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: relative;
+    top: 15px;
+    right: 30px;
+
+}
+
+.picture{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    position: relative;
+    left: 6rem;
+    bottom: 8px;
+}
+
+.ratio{
+    position: relative;
+    top: 1rem;
+}
+
+.percent{
+position: relative;
+bottom: 1.7rem;
+font-size: 0.7rem;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+color: orange;
+
+
+}
+
+.box-heading{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800;
+}
+
+
+.number{
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.small-text{
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+.day{
+    color: orange;
+}
+
+.comment{
+position: relative;
+bottom: 1.7rem;
+font-size: 0.7rem;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+color: orange;
+}
+
+#taskList{
+    height: 175px;
+    overflow-y: auto;
+}
+
+.tasks{
+    padding: 10px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.task-box{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px 20px;
+    height: 300px;
+    width: 450px;
+    background-color: white;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.taskbtn{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.taskbtn p{
+    font-weight: bold;
+    font-size: 1.1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.task-name{
+    width: 300px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.delete-icon{
+    color: red;
+    cursor: pointer;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.time{
+    width: 120px;
+    font-size: 0.75rem;
+    color: grey;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.taskbtn input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 0.5px solid rgb(220, 214, 214);
+    display: none;
+
+}
+
+#subjectInput{
+    height: 30px;
+    width: 120px;
+}
+
+.subject{
+    padding: 3px 3px;
+    width: 80px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.subject-peach{
+    background-color: rgb(255, 202, 255);
+    color: rgb(135, 26, 135);
+}
+
+
+.subject-green{
+    background-color: rgb(178, 255, 178);
+    color: green;
+}
+
+.subject-orange{
+    background-color: rgb(255, 227, 176);
+    color: orange;
+
+}
+
+.subject-blue{
+    background-color: rgb(177, 177, 254);
+    color: blue;
+}
+
+.subject-red{
+    background-color: rgb(255, 175, 175);
+    color: red;
+}
+
+
+
+.taskbtn button{
+    height: 30px;
+    width: 80px;
+    margin-bottom: 5px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid navy;
+   
+}
+
+.taskbtn button:hover{
+background-color: rgb(73, 29, 219);
+cursor: pointer;
+}
+
+.icons{
+    height: 20px;
+    width: 25px;
+    background-color: lightgray;
+    color: white;
+    border-radius: 5px;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    cursor: pointer;
+}
+
+.completed{
+    background-color: blue;
+}
+
+.timerAndtasks{
+    display: flex;
+    
+}
+
+.timer{
+     margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    height: 300px;
+    width: 280px;
+    background-color: white;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pomo-timer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.pomo-timer p{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.active-tab{
+    color: blue;
+}
+.inactive-tab{
+    color: gray;
+}
+
+.breaks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.breaks p{
+    margin: 10px;
+    font-size: 0.65rem;
+    font-weight: bold;
+}
+
+.timer-circle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: white;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    margin: 10px;
+
+    background-color: rgb(183, 180, 180);
+       
+
+}
+.timer-circle::before{
+    content: "";
+    position: absolute;
+
+    height: 135px;
+    width: 135px;
+
+    border-radius: 50%;
+    background-color: white;
+}
+.timer-content{
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.timer hr{
+    border: none;
+    height: 2px;
+    background-color: lightgray;
+    width: 100%;
+}
+
+.btns{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.start:hover{
+    background-color: rgb(40, 40, 160);
+}
+.reset:hover{
+    background-color: rgba(196, 194, 194, 0.79);
+}
+
+.start{
+    height: 30px;
+    width: 70px;
+    border: none;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.reset{
+    height: 30px;
+    width: 50px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.calendar{
+      margin: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px 20px;
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.year{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+table{
+    margin: 10px;
+
+}
+
+table td{
+    text-align: center;
+    padding: 4px;
+     
+}
+
+table td:hover{
+    background-color: blue;
+    color: white;
+    border-radius: 50%;
+    transition: 0.3s ease;
+   
+}
+
+.study-progress{
+
+    margin: 20px;
+    padding: 15px 20px;
+    height: 300px;
+    width: 450px;
+    background-color: white;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.study-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.chart{
+    flex: 1;
+
+    height: 220px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+    
+
+
+.bar-box{
+      height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.bar{
+    width: 40px;
+    background-color: blue;
+    border-radius: 10px 10px 0 0;
+    margin-left: 10px;
+}
+
+
+
+.chart-wrapper{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+.study-header p{
+    height: 30px;
+    width: 100px;
+    border-radius:5px;
+    padding: 5px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border: 0.5px solid rgb(228, 224, 224);
+
+}
+
+.hours{
+     height: 180px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    margin-top: 18px;
+
+
+    color: gray;
+    font-size: 14px;
+}
+
+.notes{
+     margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+    height: 300px;
+    width: 280px;
+    background-color: white;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.progress-rate{
+    display: flex;
+}
+
+
+.note-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.note-text p{
+    color: blue;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.note-paras{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 15px;
+}
+
+.note-card span{
+    color: rgb(92, 89, 89);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.65rem;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.note-card p{
+    font-size: 0.75rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+
+#noteInput{
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    outline: none;
+}
+
+
+
+
+.note-card.subject-red{
+    background-color: #f4d4b8;
+}
+
+.note-card.subject-green{
+    background-color: #b8e6b8;
+}
+
+.note-card.subject-blue{
+    background-color: #c9e3f1;
+}
+
+.note-card.subject-peach{
+    background-color: #ffd9c7;
+}
+
+.note-card.subject-orange{
+    background-color: #ffe2b8;
+}
+
+.note-card{
+    height: 60px;
+    width: 250px;
+    padding: 10px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.note-delete{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    color: red;
+    font-size: 16px;
+    cursor: pointer;
+
+    z-index: 10;
+}
+
+#notesContainer{
+    overflow-y: auto;
+    flex: 1;
+}
+
+
+
+
+
+.motivational-img img{
+    height: 300px ;
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+    position: absolute;
+}
+
+.motivational-img button{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    color: darkblue;
+    position: relative;
+    background-color: white;
+    top: 14rem;
+    left: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.motivational-img button:hover{
+    background-color: rgb(240, 230, 230);
+    cursor: pointer;
+}
+
+
+#taskInput,#subjectInput{
+    display: none;
+}
+
+
